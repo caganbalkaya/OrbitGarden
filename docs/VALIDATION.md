@@ -6,5 +6,5 @@
 - Desktop screenshot from the real paused simulation after a manual launch.
 - Mobile viewport 390×844: document width 390px, no horizontal overflow; controls and simulation visible. Temporary viewport override reset after checking.
 - No browser console errors during the checked flows.
-- No external runtime libraries or assets. No publication performed; GitHub Actions configuration is prepared but has not run remotely.
+- No external runtime libraries or assets. Local checks documented here; hosted publication runs the same tests and static build through GitHub Actions.
 - Physical touchscreen hardware, every browser and assistive technology combination were not tested. Canvas interaction is visual.

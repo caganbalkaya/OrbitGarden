@@ -6,6 +6,8 @@ A small interactive gravity playground. Drag back and release to launch a body, 
 
 ![Orbit Garden running in the browser](docs/screenshots/desktop.jpg)
 
+[Play in your browser](https://caganbalkaya.github.io/OrbitGarden/) · [Download v1.0.0](https://github.com/caganbalkaya/OrbitGarden/releases/tag/v1.0.0)
+
 ## Play
 
 - Drag within the simulation area to set a launch position and velocity. Pull back like a slingshot.
