@@ -1,0 +1,5 @@
+dist/
+.qa/
+release/
+node_modules/
+*.log

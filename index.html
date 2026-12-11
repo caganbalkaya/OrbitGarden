@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Orbit Garden — Gravity playground</title>
+  <meta name="description" content="Plant a planet. Find an orbit. A small, local gravity playground.">
+  <meta name="theme-color" content="#090e12">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <header><div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="22" ry="10" transform="rotate(-35 24 24)"/><circle cx="24" cy="24" r="5"/><circle cx="41" cy="13" r="3"/></svg><div><h1>ORBIT GARDEN</h1><p>A SMALL GRAVITY PLAYGROUND</p></div></div><button id="help">HOW TO PLAY <span>?</span></button></header>
+    <section class="world" aria-label="Gravity simulation">
+      <canvas id="space" tabindex="0" aria-label="Gravity playground. Drag and release to launch a body. Use the centered planet button for a keyboard alternative.">Canvas support is required.</canvas>
+      <div class="coordinates" aria-hidden="true">LOCAL SYSTEM<br><span>GRAVITY / N-BODY</span></div>
+      <div class="intro"><h2>Plant a planet.<br>Find an orbit.</h2><p>Drag back. Let go. See what stays.</p></div>
+      <div class="readout"><span><b id="count">5</b> BODIES</span><span><b id="merges">0</b> MERGED</span><span id="state">RUNNING</span></div>
+      <div id="notice" role="status" aria-live="polite">Drag anywhere to launch a planet.</div>
+    </section>
+    <section class="console" aria-label="Simulation controls">
+      <div class="group"><span class="label">SYSTEM</span><div class="row presets"><button data-preset="solar" aria-pressed="true">SOLAR</button><button data-preset="binary" aria-pressed="false">BINARY</button><button data-preset="swarm" aria-pressed="false">SWARM</button><button data-preset="empty" aria-pressed="false">EMPTY</button></div></div>
+      <div class="group"><span class="label">PLANT</span><div class="row sizes"><button data-mass="4" aria-pressed="false">SMALL</button><button data-mass="12" aria-pressed="true">MEDIUM</button><button data-mass="45" aria-pressed="false">LARGE</button><button id="add" title="Add a planet to the right of the center in a circular orbit">+ PLANET</button></div></div>
+      <div class="group transport"><span class="label">TIME</span><div class="row"><button id="pause" aria-pressed="false">PAUSE</button><button id="speed" aria-label="Simulation speed">1×</button><button id="reset" aria-label="Reset current system">RESET</button></div></div>
+    </section>
+    <footer><span>SPACE <i>pause</i> · R <i>reset</i> · DRAG <i>launch</i></span><span>NO SCORE. JUST GRAVITY.</span></footer>
+  </main>
+  <dialog id="guide" aria-labelledby="guide-title"><button id="close" aria-label="Close instructions">CLOSE</button><p class="label">FIELD NOTES</p><h2 id="guide-title">A little universe,<br>in your hands.</h2><p>Press anywhere in the sky, pull back, then release. The line shows the direction and speed of your launch. A sideways throw near a star can become an orbit.</p><ul><li>Small, medium and large change the next planet's mass.</li><li>Touching bodies merge. The larger body keeps its color.</li><li>SOLAR has a fixed star. BINARY has two moving stars. SWARM is deliberately unstable. EMPTY is your blank canvas.</li><li>+ PLANET adds a body beside the center with a circular-orbit starting speed. It also works with a keyboard.</li><li>Space pauses, R resets. Leaving this tab pauses the simulation.</li></ul><p class="fine">A playful Newtonian approximation with softened gravity and inelastic merging, not an astronomy prediction tool. No network calls, analytics or stored personal data.</p></dialog>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
